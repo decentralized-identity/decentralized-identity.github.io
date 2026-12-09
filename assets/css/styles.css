@@ -5383,7 +5383,10 @@ blockquote.blockquote-left .parson { font-weight: 600; }
   .md-p-14-l {padding-left:14%;}
   .md-p-14-half-l {padding-left:14.5%;}
   .md-p-15-l {padding-left:15%;}
-/*========================================================================
+
+}
+
+  /*========================================================================
 EXCLUSIVE ON themeforest.net
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Template Name   : AppLite
@@ -10834,4 +10837,36 @@ blockquote.blockquote-left .parson { font-weight: 600; }
   .sm-p-24-half-b {padding-bottom: 24.5%;}
   .sm-p-25-b {padding-bottom: 25%;}
   .sm-p-25-half-b {padding-bottom: 25.5%;}
+}
+
+/* Raised push-button (e.g. /join sign-up buttons), in the style of soft 3D
+   "keycap" buttons: slight rounding, diagonal sheen, darker bottom lip in the
+   button's own color, soft drop shadow. Each button sets background-color
+   inline. Older browsers ignore the gradient/shadows and get a flat button. */
+.push-button {
+  display: block;
+  margin: 8px auto 14px;
+  padding: 10px 28px 12px;
+  font-size: 1.2em;
+  font-weight: normal;
+  color: #fff;
+  border: 0;
+  border-radius: 5px;
+  background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0) 55%, rgba(0, 0, 0, 0.08) 100%);
+  box-shadow:
+    inset 0 -3px 0 rgba(0, 0, 0, 0.3),
+    0 3px 6px rgba(0, 0, 0, 0.25),
+    0 1px 2px rgba(0, 0, 0, 0.2);
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+.push-button:hover {
+  background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0.05) 55%, rgba(0, 0, 0, 0.04) 100%);
+}
+.push-button:active {
+  box-shadow:
+    inset 0 -1px 0 rgba(0, 0, 0, 0.3),
+    0 1px 2px rgba(0, 0, 0, 0.25);
+  position: relative;
+  top: 2px;
 }
