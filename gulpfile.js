@@ -12,6 +12,7 @@ const File = require("vinyl");
 const workingGroups = require('./config/working-groups');
 const specialInterestGroups = require('./config/special-interest-groups');
 const userGroups = require('./config/user-groups');
+const governance = require('./config/governance');
 
 // Update structure to include SIGs and user groups
 var structure = {
@@ -256,6 +257,7 @@ gulp.task("templates", async () => {
           workingGroups: workingGroups,
           specialInterestGroups: specialInterestGroups,
           userGroups: userGroups,
+          governance: governance,
           navigation: {
             activeWorkingGroups: activeWGs,
             activeSpecialInterestGroups: activeSIGs,
