@@ -1,0 +1,14 @@
+{% set name = "About" %}
+{% set logo = "login_screen" %}
+{% set title = "Steering Committee" %}
+{% set scope = "Enable a world where decentralized identity solutions allow entities to gain control over their identities and allow trusted interactions." %}
+{% set Mission1 = "The Decentralized Identity Foundation (DIF) exists to advance the interests of the decentralized identity community, including performing research and development to advance “pre-competitive” technical foundations towards established interoperable, global standards." %}
+
+{# projects, sc, tsc, ambassadors and team are defined in config/governance.js #}
+{% set projects = governance.projects %}
+{% set sc = governance.sc %}
+{% set tsc = governance.tsc %}
+{% set ambassadors = governance.ambassadors %}
+{% set team = governance.team %}
+
+{% extends "governance.html.njk" %}
